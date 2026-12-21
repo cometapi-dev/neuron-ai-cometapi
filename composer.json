@@ -1,5 +1,5 @@
 {
-    "name": "cometapi/neuron-ai-cometapi",
+    "name": "cometapi-dev/neuron-ai-cometapi",
     "description": "CometAPI provider package for Neuron AI (PHP) with Chat Completions and Responses API support.",
     "type": "library",
     "license": "MIT",

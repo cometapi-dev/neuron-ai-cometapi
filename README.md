@@ -10,7 +10,7 @@ Official [CometAPI](https://www.cometapi.com) provider package for [Neuron AI](h
 ## Installation
 
 ```bash
-composer require cometapi/neuron-ai-cometapi
+composer require cometapi-dev/neuron-ai-cometapi
 ```
 
 ## Quickstart
